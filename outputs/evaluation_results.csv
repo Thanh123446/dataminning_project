@@ -1,0 +1,3 @@
+Model,Accuracy,Precision (Returned=1),Recall (Returned=1),F1-score (Returned=1)
+Random Forest,1.0,1.0,1.0,1.0
+Semi-supervised,0.9986621394696537,0.9910714285714286,0.9402352941176471,0.9649843033083796
